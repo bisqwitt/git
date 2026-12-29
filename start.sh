@@ -13,4 +13,4 @@ set -eu
   echo "Git accounts ready"
 ) &
 unset INITIAL_PASSWORD MIRROR_PASSWORD
-exec /usr/bin/entrypoint /bin/s6-svscan /etc/s6
+exec /usr/bin/entrypoint s6-svscan /etc/s6
